@@ -62,7 +62,7 @@
 
    仓库里已经包含尺子进度动画、Claude Code CLI 打字动画、procedural fish、SVG 组装动效、聚光灯文字 reveal、3D 照片滚动墙、黑胶唱片机、Three.js 地球飞线、微信聊天动效等示例效果。
 
-   进群信息和交流方式也在 [`vibe-motion/skills`](https://github.com/vibe-motion/skills#交流) 里。
+   进群信息和交流方式见下方[交流群](#交流群)。
 
    [查看skills仓库](https://github.com/vibe-motion/skills)
 
@@ -73,14 +73,16 @@
 - GitHub Actions 会自动发送组织邀请、留言并关闭 Issue。
 - 在 GitHub 通知或注册邮箱中接受邀请，即可加入 Vibe Motion。
 
+## 交流群
+
+- **TG 交流群**：[t.me/zjucat](https://t.me/zjucat)
+- **微信交流群（有偿）**：B 站充电 **6 元**，会拉您进交流群。
+
+  [前往 B 站充电](https://member.bilibili.com/mall/upower-pay?mid=198345535&oid=198345535&otype=up&navhide=1&plat_id=435&share_from=h5&share_medium=iphone&share_plat=ios&share_session_id=F22B4227-2DAF-4EC0-A9C4-5E7DFA2E7462&share_source=WEIXIN&share_tag=s_i&timestamp=1791902276&unique_k=ASTZOLp&type=fullscreen)，选择 **6 元档位**。完成后，扫码添加猫学长微信，并附上充电截图，猫学长会拉您进群。
+
+  <img src="https://raw.githubusercontent.com/vibe-motion/sound/main/assets/wechat-qr.jpg" alt="猫学长微信二维码：充电 6 元后，添加微信并附上截图进交流群" width="240" />
+
 ## 更多
 
 - [Claude 不封号家宽](https://d1ck.world)
 - [官方网站](https://motionface.cc)
-- 进微信交流群（猫学妹会拉你进群）：
-
-  <img src="./wechatgroup.jpg" alt="微信交流群二维码" width="240" />
-
-- 进飞书交流群：
-
-  <img src="./feishugroup.png" alt="飞书交流群二维码" width="240" />
