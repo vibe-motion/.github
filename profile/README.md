@@ -4,21 +4,19 @@
 
 ## 快速开始
 
-1. ### 根据 srt 字幕文件全自动生成视频画面
+1. ### AI Agent Skills
 
-   [`vibe-motion/auto-motion`](https://github.com/vibe-motion/auto-motion) 是一个自动视频生成工作流：提供 `transcription.srt`，然后让 Codex 执行 `PROMPT.md`，自动拆分镜头、调用 Claude Code 制作 MG 动画，并拼接生成 `final.mp4`。
+   [`vibe-motion/skills`](https://github.com/vibe-motion/skills) 是给 AI agent 使用的 Vibe Motion skills 集合，适合配合 Claude Code 等智能体快速生成动效。
 
    ```bash
-   codex exec \
-     --cd . \
-     --sandbox danger-full-access \
-     --ask-for-approval never \
-     - < PROMPT.md
+   npx skills add vibe-motion/skills
    ```
 
-   目前仅支持hyperframes，后续可能会支持remotion或者我改进的vibe-motion
+   仓库里已经包含尺子进度动画、Claude Code CLI 打字动画、procedural fish、SVG 组装动效、聚光灯文字 reveal、3D 照片滚动墙、黑胶唱片机、Three.js 地球飞线、微信聊天动效等示例效果。
 
-   [查看auto-motion仓库](https://github.com/vibe-motion/auto-motion)
+   进群信息和交流方式见下方[交流群](#交流群)。
+
+   [查看skills仓库](https://github.com/vibe-motion/skills)
 
 2. ### 2D 动画 -> 手动 vibe coding 2D 动画
 
@@ -40,19 +38,21 @@
 
    [查看create-vibe-motion-3d仓库](https://github.com/vibe-motion/create-vibe-motion-3d)
 
-4. ### AI Agent Skills
+4. ### 根据 srt 字幕文件全自动生成视频画面
 
-   [`vibe-motion/skills`](https://github.com/vibe-motion/skills) 是给 AI agent 使用的 Vibe Motion skills 集合，适合配合 Claude Code 等智能体快速生成动效。
+   [`vibe-motion/auto-motion`](https://github.com/vibe-motion/auto-motion) 是一个自动视频生成工作流：提供 `transcription.srt`，然后让 Codex 执行 `PROMPT.md`，自动拆分镜头、调用 Claude Code 制作 MG 动画，并拼接生成 `final.mp4`。
 
    ```bash
-   npx skills add vibe-motion/skills
+   codex exec \
+     --cd . \
+     --sandbox danger-full-access \
+     --ask-for-approval never \
+     - < PROMPT.md
    ```
 
-   仓库里已经包含尺子进度动画、Claude Code CLI 打字动画、procedural fish、SVG 组装动效、聚光灯文字 reveal、3D 照片滚动墙、黑胶唱片机、Three.js 地球飞线、微信聊天动效等示例效果。
+   目前仅支持hyperframes，后续可能会支持remotion或者我改进的vibe-motion
 
-   进群信息和交流方式见下方[交流群](#交流群)。
-
-   [查看skills仓库](https://github.com/vibe-motion/skills)
+   [查看auto-motion仓库](https://github.com/vibe-motion/auto-motion)
 
 ## join vibe-motion dev team
 
