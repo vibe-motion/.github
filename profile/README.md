@@ -12,7 +12,7 @@
    npx skills add vibe-motion/skills
    ```
 
-   仓库里已经包含尺子进度动画、Claude Code CLI 打字动画、procedural fish、SVG 组装动效、聚光灯文字 reveal、3D 照片滚动墙、黑胶唱片机、Three.js 地球飞线、微信聊天动效等示例效果。
+   提供 colorize 黑白上色转场、Logo 转 SVG 动效、鱼眼推镜等通用技能，让 Opus 5.5 等模型通过可复用工作流，完成原生能力之外的视觉效果。
 
    进群信息和交流方式见下方[交流群](#交流群)。
 
