@@ -72,4 +72,4 @@
 
 ## 更多
 
-- [Claude 不封号家宽](https://d1ck.world)
+- [猫学长自用家宽，两年没封号](https://d1ck.world)
