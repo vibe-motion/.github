@@ -66,9 +66,9 @@
 - **TG 交流群**：[t.me/zjucat](https://t.me/zjucat)
 - **微信交流群**：已开到第 3 群，累计 1300 人免费入群，我和热爱 AI 的观众们一起分享了许多干货与经验。因群超 200 人需手动邀请、拉群耗时，自 **11 月 1 日起设 6 元入群门槛**，感谢理解。
 
-  [前往 B 站充电](https://member.bilibili.com/mall/upower-pay?mid=198345535&oid=198345535&otype=up&navhide=1&plat_id=435&share_from=h5&share_medium=iphone&share_plat=ios&share_session_id=F22B4227-2DAF-4EC0-A9C4-5E7DFA2E7462&share_source=WEIXIN&share_tag=s_i&timestamp=1791902276&unique_k=ASTZOLp&type=fullscreen)，选择 **6 元档**，扫码添加猫学长微信，附充电截图进群。**30 元档**另可获取我自研或自用的 skill，持续更新。
+  [前往 B 站充电](https://member.bilibili.com/mall/upower-pay?mid=198345535&oid=198345535&otype=up&navhide=1&plat_id=435&share_from=h5&share_medium=iphone&share_plat=ios&share_session_id=F22B4227-2DAF-4EC0-A9C4-5E7DFA2E7462&share_source=WEIXIN&share_tag=s_i&timestamp=1791902276&unique_k=ASTZOLp&type=fullscreen)，选择 **6 元档**，扫码添加猫学妹微信（多喝冰水），附充电截图进群。**30 元档**另可获取我自研或自用的 skill，持续更新。
 
-  <img src="https://raw.githubusercontent.com/vibe-motion/sound/main/assets/wechat-qr.jpg" alt="猫学长微信二维码：充电 6 元后，添加微信并附上截图进交流群" width="240" />
+  <img src="https://raw.githubusercontent.com/vibe-motion/.github/main/profile/wechatgroup.jpg" alt="猫学妹（多喝冰水）的微信二维码：充电 6 元后，添加微信并附上截图进交流群" width="240" />
 
 ## 更多
 
