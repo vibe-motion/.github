@@ -64,11 +64,11 @@
 ## 交流群
 
 - **TG 交流群**：[t.me/zjucat](https://t.me/zjucat)
-- **微信交流群**：已开到第 3 群，累计 1300 人免费入群，我和热爱 AI 的观众们一起分享了许多干货与经验。
+- **微信交流群**：vibe-motion 5 群
 
-  入群免费，扫码添加猫学妹微信（多喝冰水）即可申请。
+  用微信扫描下方二维码即可免费入群。二维码在 12 月 10 日前有效。
 
-  <img src="https://raw.githubusercontent.com/vibe-motion/.github/main/profile/wechatgroup.jpg" alt="猫学妹（多喝冰水）的微信二维码" width="240" />
+  <img src="https://raw.githubusercontent.com/vibe-motion/.github/main/profile/wechat-group-5-2026-12-03.jpg" alt="vibe-motion 5 群微信入群二维码" width="320" />
 
   微信群超过 200 人后就只能手动邀请入群了，人多了也挺辛苦的。愿意支持的话可以[到 B 站充个 6 元的电](https://member.bilibili.com/mall/upower-pay?mid=198345535&oid=198345535&otype=up&navhide=1&plat_id=435&share_from=h5&share_medium=iphone&share_plat=ios&share_session_id=F22B4227-2DAF-4EC0-A9C4-5E7DFA2E7462&share_source=WEIXIN&share_tag=s_i&timestamp=1791902276&unique_k=ASTZOLp&type=fullscreen)。
 
