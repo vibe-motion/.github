@@ -1,79 +1,26 @@
-# 欢迎来到 Vibe Motion 👋
+# Vibe Motion
 
-> Prompts → code → motion graphics.
+**Vibe motion 就是用 vibe coding 做视频和动效。** 跟 AI 说说想要的画面，让它先写代码跑出一版，再看着效果一点点改。
 
-## 快速开始
+## 我现在怎么做
 
-1. ### AI Agent Skills
+1. **先找动效参考。** 我一般先逛 [MotionFace](https://motionface.cc/)，挑一两个风格或节奏接近的案例。如果有源码，就把仓库链接也发给 AI，再告诉它这次想怎么改。
+2. **给视频配音效。** [`vibe-motion/sound`](https://github.com/vibe-motion/sound) 是我现在最常用的 Skill。比如「给卡片入场找一个 0.3 秒的掠过声」，它会给我几个候选，我听完再挑。
 
-   [`vibe-motion/skills`](https://github.com/vibe-motion/skills) 是给 AI agent 使用的 Vibe Motion skills 集合，适合配合 Claude Code 等智能体快速生成动效。
+想从空项目开始，可以用 [2D 脚手架](https://github.com/vibe-motion/create-vibe-motion)（Remotion）或 [3D 脚手架](https://github.com/vibe-motion/create-vibe-motion-3d)（Three.js）。
 
-   ```bash
-   npx skills add vibe-motion/skills
-   ```
+## 早期项目
 
-   提供 colorize 黑白上色转场、Logo 转 SVG 动效、鱼眼推镜等通用技能，让 Opus 5.5 等模型通过可复用工作流，完成原生能力之外的视觉效果。
+[`skills/`](https://github.com/vibe-motion/skills) 和 [`auto-motion/`](https://github.com/vibe-motion/auto-motion) 都是早期的做法，现在没必要安装了。想研究单个动效怎么拆，可以翻 `skills/`。想看怎么从字幕拆镜头，可以翻 `auto-motion/`。
 
-   进群信息和交流方式见下方[交流群](#交流群)。
+## 加入 Vibe Motion
 
-   [查看skills仓库](https://github.com/vibe-motion/skills)
-
-2. ### 2D 动画 -> 手动 vibe coding 2D 动画
-
-   基于 [Remotion](https://www.remotion.dev/) 的程序化视频与动态图形脚手架。
-
-   ```bash
-   npm create vibe-motion@latest my-app
-   ```
-
-   [查看create-vibe-motion仓库](https://github.com/vibe-motion/create-vibe-motion)
-
-3. ### 3D 动画 -> 手动 vibe coding 3D 动画
-
-   基于 [Three.js](https://threejs.org/) 和 [Puppeteer](https://pptr.dev/) 的 3D 动画脚手架，用于确定性地渲染和导出帧序列。
-
-   ```bash
-   npm create vibe-motion-3d@latest my-app
-   ```
-
-   [查看create-vibe-motion-3d仓库](https://github.com/vibe-motion/create-vibe-motion-3d)
-
-4. ### 根据 srt 字幕文件全自动生成视频画面
-
-   [`vibe-motion/auto-motion`](https://github.com/vibe-motion/auto-motion) 是一个自动视频生成工作流：提供 `transcription.srt`，然后让 Codex 执行 `PROMPT.md`，自动拆分镜头、调用 Claude Code 制作 MG 动画，并拼接生成 `final.mp4`。
-
-   ```bash
-   codex exec \
-     --cd . \
-     --sandbox danger-full-access \
-     --ask-for-approval never \
-     - < PROMPT.md
-   ```
-
-   目前仅支持hyperframes，后续可能会支持remotion或者我改进的vibe-motion
-
-   [查看auto-motion仓库](https://github.com/vibe-motion/auto-motion)
-
-## join vibe-motion dev team
-
-- 点击 [提交加入申请](https://github.com/vibe-motion/.github/issues/new?title=%E7%94%B3%E8%AF%B7%E5%8A%A0%E5%85%A5%20Vibe%20Motion&body=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%8A%A0%E5%85%A5%20Vibe%20Motion%20%E7%BB%84%E7%BB%87%E3%80%82%0A%0A%E6%88%91%E7%9A%84%20GitHub%20%E8%B4%A6%E5%8F%B7%EF%BC%9A%40%0A%0A%E6%88%91%E6%84%9F%E5%85%B4%E8%B6%A3%E7%9A%84%E6%96%B9%E5%90%91%20/%20%E6%83%B3%E5%81%9A%E7%9A%84%E5%86%85%E5%AE%B9%EF%BC%9A%0A)，填写你的 GitHub 账号、感兴趣的方向或想参与的内容，然后创建 Issue。
-- 等待维护者审核并添加 `invite-to-org` 标签(好像github没给我推送邮件，可以加我微信主动催我加tag）。
-- GitHub Actions 会自动发送组织邀请、留言并关闭 Issue。
-- 在 GitHub 通知或注册邮箱中接受邀请，即可加入 Vibe Motion。
+[提交加入申请](https://github.com/vibe-motion/.github/issues/new?title=%E7%94%B3%E8%AF%B7%E5%8A%A0%E5%85%A5%20Vibe%20Motion&body=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%8A%A0%E5%85%A5%20Vibe%20Motion%20%E7%BB%84%E7%BB%87%E3%80%82%0A%0A%E6%88%91%E7%9A%84%20GitHub%20%E8%B4%A6%E5%8F%B7%EF%BC%9A%40%0A%0A%E6%88%91%E6%84%9F%E5%85%B4%E8%B6%A3%E7%9A%84%E6%96%B9%E5%90%91%20/%20%E6%83%B3%E5%81%9A%E7%9A%84%E5%86%85%E5%AE%B9%EF%BC%9A%0A)，写一下你的 GitHub 账号和想做什么。维护者审核后，留意 GitHub 通知或注册邮箱里的邀请。
 
 ## 交流群
 
-- **TG 交流群**：[t.me/zjucat](https://t.me/zjucat)
-- **微信交流群**：vibe-motion 5 群已满 200 人
+- **Telegram** [t.me/zjucat](https://t.me/zjucat)
+- **微信** 扫码添加猫学妹（多喝冰水），免费申请入群。
+- **B 站** 音效、BGM 和混音的完整 Skill 包见 [充电动态](https://www.bilibili.com/opus/1270901129543155716)。
 
-  入群免费，扫码添加猫学妹微信（多喝冰水）即可申请。
-
-  <img src="https://raw.githubusercontent.com/vibe-motion/.github/main/profile/wechatgroup.jpg" alt="猫学妹（多喝冰水）的微信二维码" width="240" />
-
-  微信群超过 200 人后就只能手动邀请入群了，人多了也挺辛苦的。愿意支持的话可以[到 B 站充个 6 元的电](https://member.bilibili.com/mall/upower-pay?mid=198345535&oid=198345535&otype=up&navhide=1&plat_id=435&share_from=h5&share_medium=iphone&share_plat=ios&share_session_id=F22B4227-2DAF-4EC0-A9C4-5E7DFA2E7462&share_source=WEIXIN&share_tag=s_i&timestamp=1791902276&unique_k=ASTZOLp&type=fullscreen)。
-
-  我自用的满血版 Skill 可以在 [B 站充电动态](https://www.bilibili.com/opus/1270901129543155716) 领取，音效、BGM 和混音三个 Skill 都打包在同一个 ZIP 里。
-
-## 更多
-
-- [猫学长自用家宽，两年没封号](https://d1ck.world)
+<img src="https://raw.githubusercontent.com/vibe-motion/.github/main/profile/wechatgroup.jpg" alt="猫学妹（多喝冰水）的微信二维码" width="240" />
