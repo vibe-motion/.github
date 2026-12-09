@@ -27,6 +27,6 @@
 
 - **Telegram** [t.me/zjucat](https://t.me/zjucat)
 - **微信** 扫码添加猫学妹（多喝冰水），她会拉你进群。
-- **B 站** 目前没有单独的课程，只有 [B 站充电视频](https://www.bilibili.com/video/BV1ukxd6GEPR/)。已经发了两期长视频，分别是 17 分 25 秒和 34 分 45 秒。
+- **B 站** 目前没有课程，只有 [B 站充电视频](https://www.bilibili.com/video/BV1ukxd6GEPR/)。已经发了两期长视频，分别是 17 分 25 秒和 34 分 45 秒。
 
 <img src="https://raw.githubusercontent.com/vibe-motion/.github/main/profile/wechatgroup.jpg" alt="猫学妹（多喝冰水）的微信二维码" width="240" />
