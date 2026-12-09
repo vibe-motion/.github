@@ -1,17 +1,23 @@
 # Vibe Motion
 
-**Vibe motion 就是用 vibe coding 做视频和动效。** 跟 AI 说说想要的画面，让它先写代码跑出一版，再看着效果一点点改。
+**vibe motion = vibe coding 做视频**。这是个描述创作方式的术语。
+
+先找参考，跟 AI 说说想要的画面，跑出一版后边看边改，最后配音效。
 
 ## 我现在怎么做
 
 1. **先找动效参考。** 我一般先逛 [MotionFace](https://motionface.cc/)，挑一两个风格或节奏接近的案例。如果有源码，就把仓库链接也发给 AI，再告诉它这次想怎么改。
-2. **给视频配音效。** [`vibe-motion/sound`](https://github.com/vibe-motion/sound) 是我现在最常用的 Skill。比如「给卡片入场找一个 0.3 秒的掠过声」，它会给我几个候选，我听完再挑。
-
-想从空项目开始，可以用 [2D 脚手架](https://github.com/vibe-motion/create-vibe-motion)（Remotion）或 [3D 脚手架](https://github.com/vibe-motion/create-vibe-motion-3d)（Three.js）。
+2. **做画面。** 我现在更常让 AI 直接用 HTML 和 Canvas 写画面和动画，给基模多一点发挥空间。Remotion 和 HyperFrames 都可以跳过。
+3. **给视频配音效。** [`vibe-motion/sound`](https://github.com/vibe-motion/sound) 是我现在最常用的 Skill。比如「给卡片入场找一个 0.3 秒的掠过声」，它会给我几个候选，我听完再挑。
 
 ## 早期项目
 
-[`skills/`](https://github.com/vibe-motion/skills) 和 [`auto-motion/`](https://github.com/vibe-motion/auto-motion) 都是早期的做法，现在没必要安装了。想研究单个动效怎么拆，可以翻 `skills/`。想看怎么从字幕拆镜头，可以翻 `auto-motion/`。
+这四个仓库现在都可以跳过安装，有需要时翻翻里面的思路。
+
+- [`skills/`](https://github.com/vibe-motion/skills) 里有单个动效的拆解和实现。
+- [`auto-motion/`](https://github.com/vibe-motion/auto-motion) 记录了按字幕拆镜头、生成画面的流程。
+- [`create-vibe-motion`](https://github.com/vibe-motion/create-vibe-motion) 是早期的 Remotion 2D 视频脚手架。
+- [`create-vibe-motion-3d`](https://github.com/vibe-motion/create-vibe-motion-3d) 是早期的 Three.js 3D 动画脚手架。
 
 ## 加入 Vibe Motion
 
