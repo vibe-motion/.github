@@ -10,6 +10,12 @@
 2. **做画面。** 我现在更常让 AI 直接用 HTML 和 Canvas 写画面和动画，给基模多一点发挥空间。Remotion 和 HyperFrames 都可以跳过。
 3. **给视频配音效。** [`vibe-motion/sound`](https://github.com/vibe-motion/sound) 是我现在最常用的 Skill。比如「给卡片入场找一个 0.3 秒的掠过声」，它会给我几个候选，我听完再挑。
 
+## Dance · 让代码跟着音乐跳舞
+
+做音乐短片时，我会把 BGM 和 [`vibe-motion/dance`](https://github.com/vibe-motion/dance) 一起发给 AI。这个 Skill 会根据音乐的重拍和停顿，编排 2D 动画、3D 运镜和粒子转场。
+
+比如，镜头第一次绕回来，看见的是发光的 ∞。第二次拉开，两个环变成「3D」，镜头从 D 中间穿过去，落到舞台上。想自己试试，可以[复制这句提示词](https://github.com/vibe-motion/dance#复制这句话试试)，用自己的音乐或仓库里的默认片段做一版。
+
 ## 早期项目
 
 这四个仓库现在都可以跳过安装，有需要时翻翻里面的思路。
