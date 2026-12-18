@@ -32,7 +32,12 @@
 ## 交流群
 
 - **Telegram** [t.me/zjucat](https://t.me/zjucat)
-- **微信** 扫码添加猫学妹（多喝冰水），她会拉你进群。
-- **B 站** 都在问的课：没课程，只有两期 [B 站充电视频](https://www.bilibili.com/video/BV1ukxd6GEPR/)，分别是 34 分钟和 [17 分钟](https://www.bilibili.com/video/BV1Hmkez4Emj/)。建议按顺序看，就是我的 vibe motion 实操。
+- **微信** 扫码加入 vibe-motion 6 群，群二维码在 12 月 25 日前有效。
 
-<img src="https://raw.githubusercontent.com/vibe-motion/.github/main/profile/wechatgroup.jpg" alt="猫学妹（多喝冰水）的微信二维码" width="240" />
+  <img src="https://raw.githubusercontent.com/vibe-motion/.github/main/profile/wechat-group-6-2026-12-18.jpg" alt="vibe-motion 6 群微信入群二维码" width="320" />
+
+  如果扫群码进不去，可以用下方二维码添加猫学妹（多喝冰水），她会拉你进群。
+
+  <img src="https://raw.githubusercontent.com/vibe-motion/.github/main/profile/wechatgroup.jpg" alt="猫学妹（多喝冰水）的微信二维码" width="240" />
+
+- **B 站** 都在问的课：没课程，只有两期 [B 站充电视频](https://www.bilibili.com/video/BV1ukxd6GEPR/)，分别是 34 分钟和 [17 分钟](https://www.bilibili.com/video/BV1Hmkez4Emj/)。建议按顺序看，就是我的 vibe motion 实操。
